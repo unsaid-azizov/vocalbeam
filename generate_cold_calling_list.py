@@ -11,7 +11,7 @@ import time
 from tqdm import tqdm
 
 # Configuration
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = ""
 OPENROUTER_MODEL = "google/gemma-3-27b-it:free"
 GOOGLE_PLACES = "dataset_crawler-google-places_2025-10-25_09-55-30-577_full.xlsx"
 REVIEWS_FILE = "dataset_Google-Maps-Reviews-Scraper_2025-10-25_10-57-09-863_full.xlsx"
