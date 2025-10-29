@@ -1,0 +1,49 @@
+AI Review,Name,Address,City,Phone,Website,Google Maps URL,Rating,Review Count
+"```json
+{
+  ""name"": ""Brett"",
+  ""contact_details"": {
+    ""phone"": ""+44 7415 119500"",
+    ""address"": ""nan"",
+    ""city"": ""nan"",
+    ""website"": ""http://bwdplumbingheating.co.uk/""
+  },
+  ""call_notes"": [
+    ""Consistently praised for quick, effective problem-solving – often fixing issues others couldn't."",
+    ""Customers highlight Brett's honesty, clear communication, and going 'the extra mile' for quality work.""
+  ],
+  ""review_highlight"": ""Brett project managed our bathroom in the summer...he is super contactable and responsive, friendly and a perfectionist with his finish - we feel lucky to have found him!""
+}
+```",BWD Plumbing & Heating,,,+44 7415 119500,http://bwdplumbingheating.co.uk/,https://www.google.com/maps/search/?api=1&query=BWD%20Plumbing%20%26%20Heating&query_place_id=ChIJaVhPmLCv2EcRjhKnlzN8lmk,5.0,261
+"```json
+{
+  ""name"": ""Joe"",
+  ""contact_details"": {
+    ""phone"": ""+44 7800 820668"",
+    ""address"": ""8 Trinity Pl, Bexleyheath DA6 7AY"",
+    ""city"": ""Bexleyheath"",
+    ""website"": ""http://www.jrheating.co.uk/""
+  },
+  ""call_notes"": [
+    ""Customers consistently praise Joe's friendly, helpful, and clear communication."",
+    ""High ratings and repeat business indicate strong customer satisfaction and reliability.""
+  ],
+  ""review_highlight"": ""“Joe was incredibly helpful and friendly, providing clear advice…His approachable manner made the entire process stress-free and gave me great confidence in his expertise.”""
+}
+```",J R Heating & Plumbing,"8 Trinity Pl, Bexleyheath DA6 7AY, United Kingdom",Bexleyheath,+44 7800 820668,http://www.jrheating.co.uk/,https://www.google.com/maps/search/?api=1&query=J%20R%20Heating%20%26%20Plumbing&query_place_id=ChIJmSx3YW-x2EcR-kQ-N_gKvag,4.9,40
+"```json
+{
+  ""name"": ""Joseph"",
+  ""contact_details"": {
+    ""phone"": ""+44 7398 690321"",
+    ""address"": ""33 Holly Hill Rd, Belvedere, Erith DA8 1QB"",
+    ""city"": ""Erith"",
+    ""website"": ""https://www.emergencyplumber365.co.uk/""
+  },
+  ""call_notes"": [
+    ""Multiple customers specifically praise 'Joseph' by name for his professionalism and quick response times."",
+    ""Customers highlight Joseph's thoroughness, going above and beyond to fix issues and offer helpful advice.""
+  ],
+  ""review_highlight"": ""“Joseph came to my part-rental property for an emergency gas repair… From the moment Joseph arrived, he was professional, knowledgeable, and reassuring. He and his teammate worked tirelessly from 8:30 in the morning until midnight to ensure the job was completed safely and properly.”""
+}
+```",Emergency Plumber 365,"33 Holly Hill Rd, Belvedere, Erith DA8 1QB, United Kingdom",Erith,+44 7398 690321,https://www.emergencyplumber365.co.uk/,https://www.google.com/maps/search/?api=1&query=Emergency%20Plumber%20365&query_place_id=ChIJ2Tenzbmv2EcRHEOqSSGcfn8,5.0,169
